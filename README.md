@@ -1,2 +1,1 @@
 # StudentRegistartionForm
-StudentRegistartionForm
